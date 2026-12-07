@@ -1,4 +1,4 @@
-﻿using PriusParts.Framework.Pages;
+﻿using Selenium.Aquality.Framework.Pages;
 using TechTalk.SpecFlow;
 
 namespace Selenium.Aquality.Framework.StepDefinitions

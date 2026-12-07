@@ -1,9 +1,9 @@
-﻿using System.Linq;
+using System.Linq;
 using NUnit.Framework;
-using PriusParts.Framework.Pages;
+using Selenium.Aquality.Framework.Pages;
 using TechTalk.SpecFlow;
 
-namespace PriusParts.Framework.Steps
+namespace Selenium.Aquality.Framework.StepDefinitions
 {
     [Binding]
     public class SauceDemoShoppingCartSteps
@@ -18,10 +18,6 @@ namespace PriusParts.Framework.Steps
             Assert.That(_cartPage.State.WaitForDisplayed(), Is.True, "Shopping cart page did not load.");
             _cartPage.RemoveProduct(productName);
         }
-
-        [Then(@"the cart badge count should be (\d+)")]
-        public void ThenTheCartBadgeCountShouldBe(int expectedCount) =>
-            _inventoryPage.AssertCartBadgeCount(expectedCount);
 
         [Then(@"the shopping cart should be empty")]
         public void ThenTheShoppingCartShouldBeEmpty() =>

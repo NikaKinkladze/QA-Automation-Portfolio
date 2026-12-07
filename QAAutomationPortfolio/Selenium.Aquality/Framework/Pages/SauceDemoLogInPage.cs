@@ -2,7 +2,7 @@
 using Aquality.Selenium.Forms;
 using OpenQA.Selenium;
 
-namespace PriusParts.Framework.Pages
+namespace Selenium.Aquality.Framework.Pages
 {
     public class SauceDemoLoginPage : Form
     {
