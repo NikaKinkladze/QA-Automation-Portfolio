@@ -1,8 +1,8 @@
 ﻿using NUnit.Framework;
-using PriusParts.Framework.Pages;
+using Selenium.Aquality.Framework.Pages;
 using TechTalk.SpecFlow;
 
-namespace PriusParts.Framework.Steps
+namespace Selenium.Aquality.Framework.StepDefinitions
 {
     [Binding]
     public class AuthenticationSteps

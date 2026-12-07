@@ -2,7 +2,7 @@
 using Aquality.Selenium.Core.Utilities;
 using TechTalk.SpecFlow;
 
-namespace PriusParts.Framework.Hooks
+namespace Selenium.Aquality.Framework.Hooks
 {
     [Binding]
     internal class Hooks

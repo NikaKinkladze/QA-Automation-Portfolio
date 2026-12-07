@@ -3,7 +3,7 @@ using Aquality.Selenium.Forms;
 using OpenQA.Selenium;
 using System.Globalization;
 
-namespace PriusParts.Framework.Pages
+namespace Selenium.Aquality.Framework.Pages
 {
     public class SauceDemoInventoryPage : Form
     {
